@@ -31,7 +31,7 @@ Tự động hóa & Viết kịch bản (Scripting, Web Scraping)
 
 Phát triển Game & Ứng dụng Desktop
 
-🛠 Cài đặt môi trường
+# 🛠 Cài đặt môi trường
 
 1. Cài đặt Python
 
