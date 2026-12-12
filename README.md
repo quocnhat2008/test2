@@ -1,6 +1,6 @@
-🐍 Giới Thiệu Về Lập Trình Python (Introduction to Python)
+# 🐍 Giới Thiệu Về Lập Trình Python (Introduction to Python)
 Chào mừng bạn đến với kho lưu trữ Giới thiệu về Python! Dự án này cung cấp lộ trình, kiến thức nền tảng và các ví dụ thực hành giúp người mới bắt đầu làm quen với ngôn ngữ lập trình Python một cách trực quan và dễ hiểu nhất.
-📖 Mục Lục
+#📖 Mục Lục
 Python là gì?
 Tại sao nên học Python?
 Cài đặt môi trường
@@ -10,10 +10,10 @@ Ví dụ "Hello, World!"
 Tài liệu tham khảo
 Đóng góp
 Giấy phép
-🤔 Python là gì?
+# 🤔 Python là gì?
 Python là một ngôn ngữ lập trình bậc cao, thông dịch (interpreted), hướng đối tượng và đa mục đích. Được tạo ra bởi Guido van Rossum và phát hành lần đầu vào năm 1991, triết lý thiết kế của Python nhấn mạnh vào khả năng đọc hiểu của mã nguồn thông qua việc sử dụng khoảng trắng (indentation) đáng kể.
 
-🚀 Tại sao nên học Python?
+# 🚀 Tại sao nên học Python?
 
 Dễ học, dễ đọc: Cú pháp đơn giản, gần gũi với ngôn ngữ tự nhiên (tiếng Anh), rất phù hợp cho người mới bắt đầu.
 
