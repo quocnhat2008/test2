@@ -62,7 +62,7 @@ venv\Scripts\activate
 source venv/bin/activate
 
 
-📂 Cấu trúc thư mục
+#📂 Cấu trúc thư mục
 
 ten-du-an-python/
 │
@@ -75,7 +75,7 @@ ten-du-an-python/
 └── README.md               # Tài liệu giới thiệu dự án
 
 
-📚 Nội dung chính
+#📚 Nội dung chính
 
 Làm quen với Python: Cài đặt IDE (VS Code, PyCharm) và chạy chương trình đầu tiên.
 
@@ -109,7 +109,7 @@ Chạy chương trình:
 python hello.py
 
 
-🔗 Tài liệu tham khảo
+#🔗 Tài liệu tham khảo
 
 Tài liệu chính thức của Python (Tiếng Anh)
 
@@ -117,7 +117,7 @@ Real Python - Hướng dẫn thực hành chuyên sâu
 
 W3Schools Python Tutorial
 
-🤝 Đóng góp
+# 🤝 Đóng góp
 
 Mọi đóng góp đều được hoan nghênh! Nếu bạn muốn bổ sung bài học hoặc sửa lỗi, vui lòng làm theo các bước sau:
 
